@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo"></div>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact" class="contact-btn">Contact</a>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h3>Hello, I'm</h3>
+            <h1>Albin P Sabu</h1>
+            
+            <p style="font-size: 1.1rem; line-height: 1.6; max-width: 600px;">
+                Versatile Computer Science student with a strong foundation in 
+                <span class="highlight">Full Stack Web Development (PHP/MySQL)</span> and demonstrable skills in 
+                <span class="highlight">Data-Driven Digital Marketing & Meta Ads Strategy</span>.
+            </p>
+            
+            <div class="social-icons">
+                <a href="https://linkedin.com/in/albinpsabu" target="_blank"><i class="fab fa-linkedin"></i></a>
+                <a href="https://github.com/albinpsabu" target="_blank"><i class="fab fa-github"></i></a>
+                <a href="mailto:albinpsabu5@gmail.com"><i class="fas fa-envelope"></i></a>
+            </div>
+            
+            <a href="#projects" class="btn-primary">View My Work</a>
+        </div>
+    </section>
+
+    <section id="projects" class="section">
+        <h2 class="section-title">My <span>Projects</span></h2>
+        
+        <div class="projects-grid">
+            
+            <div class="card">
+                <div class="card-image">
+                    <img src="church.png" alt="Church Project">
+                </div>
+                <div class="card-info">
+                    <h3>Community Management System</h3>
+                    <p>A dynamic website with Admin Login, Event Management, and Member Dashboard.</p>
+                    <div class="tags">
+                        <span>HTML</span><span>CSS</span><span>PHP</span><span>MySQL</span>
+                    </div>
+                    <div class="links" style="display: flex; gap: 10px; margin-top: 15px;">
+                        <a href="http://bethel-church-project.rf.gd" target="_blank" class="btn-primary" style="font-size: 13px; padding: 8px 12px;">
+                            <i class="fas fa-external-link-alt"></i> Live
+                        </a>
+                        <a href="https://github.com/albinpsabu/church-management-system" target="_blank" class="btn-small">View Code <i class="fas fa-code"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-image">
+                    <img src="recipe.png" alt="AI Recipe App">
+                </div>
+                <div class="card-info">
+                    <h3>AI Recipe Recommendation Engine</h3>
+                    <p>Machine Learning app that suggests recipes based on ingredients using TF-IDF & Cosine Similarity.</p>
+                    <div class="tags">
+                        <span>Python</span><span>Flask</span><span>ML</span><span>JS</span>
+                    </div>
+                    <div class="links" style="margin-top: 15px;">
+                        <a href="https://albinpsabu.github.io/recipe-recommender/" target="_blank" class="btn-primary" style="font-size: 13px; padding: 8px 12px;">
+                            <i class="fas fa-play"></i> Demo
+                        </a>
+                        <a href="https://github.com/albinpsabu/recipe-recommender" target="_blank" class="btn-small">View Code <i class="fas fa-code"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-image">
+                    <img src="retro.png" alt="RetroGen App">
+                </div>
+                <div class="card-info">
+                    <h3>RetroGen Image Processor</h3>
+                    <p>A vintage photo creator using HTML5 Canvas & JS to turn uploads into downloadable Polaroids.</p>
+                    <div class="tags">
+                        <span>JavaScript</span><span>HTML5 Canvas</span><span>CSS Filters</span>
+                    </div>
+                    <div class="links" style="display: flex; gap: 10px; margin-top: 15px;">
+                        <a href="https://albinpsabu.github.io/retro-polaroid/" target="_blank" class="btn-primary" style="font-size: 13px; padding: 8px 12px;">
+                            <i class="fas fa-play"></i> Demo
+                        </a>
+                        <a href="https://github.com/albinpsabu/retro-polaroid" target="_blank" class="btn-small">View Code <i class="fas fa-code"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-image">
+                    <img src="calculator.png" alt="JS Calculator">
+                </div>
+                <div class="card-info">
+                    <h3>JavaScript Calculator</h3>
+                    <p>A glassmorphism-styled calculator featuring advanced DOM manipulation and logic.</p>
+                    <div class="tags">
+                        <span>JavaScript</span><span>HTML5</span><span>CSS3</span>
+                    </div>
+                    <div class="links" style="display: flex; gap: 10px; margin-top: 15px;">
+                        <a href="https://albinpsabu.github.io/calculator/" target="_blank" class="btn-primary" style="font-size: 13px; padding: 8px 12px;">
+                            <i class="fas fa-play"></i> Demo
+                        </a>
+                        <a href="https://github.com/albinpsabu/calculator" class="btn-small">View Code <i class="fas fa-code"></i></a>
+                    </div>
+                </div>
+            </div>
+<div class="card">
+    <div class="card-image">
+        <img src="weather.png" alt="SkyCast Weather App">
+    </div>
+    <div class="card-info">
+        <h3>SkyCast Weather Dashboard</h3>
+        <p>A glass-morphism styled dashboard that fetches real-time climate data (Temp, Humidity, Wind) for any city globally via API.</p>
+        <div class="tags">
+            <span>Fetch API</span><span>JSON</span><span>Async/Await</span>
+        </div>
+        <div class="links" style="display: flex; gap: 10px; margin-top: 15px;">
+            <a href="https://albinpsabu.github.io/weather-app/" target="_blank" class="btn-primary" style="font-size: 13px; padding: 8px 12px;">
+                <i class="fas fa-play"></i> Demo
+            </a>
+            <a href="https://github.com/albinpsabu/weather-app" target="_blank" class="btn-small">View Code <i class="fas fa-code"></i></a>
+        </div>
+    </div>
+</div>
+        </div>
+    </section>
+
+    <section id="about" class="section">
+        <h2 class="section-title">About <span>Me</span></h2>
+        
+        <div class="about-box">
+            <p style="font-size: 16px; line-height: 1.8; color: #ddd; margin-bottom: 20px;">
+                Motivated <strong>Junior Full Stack Developer</strong> with a strong foundation in software development. 
+                I specialize in building functional, database-driven web applications and exploring 
+                <span style="color: var(--accent);">AI/Machine Learning solutions</span>.
+            </p>
+            
+            <p style="font-size: 16px; line-height: 1.8; color: #ddd; margin-bottom: 30px;">
+                I also have a keen interest in <strong>Digital Marketing</strong>, specifically leveraging data to optimize 
+                paid media campaigns on Meta platforms. I am eager to join a dynamic team where I can contribute 
+                both technical code and strategic growth insights.
+            </p>
+
+            <div style="margin-top: 40px; border-top: 1px dashed #222; padding-top: 30px; margin-bottom: 40px;">
+                <h3 style="color: var(--accent); margin-top: 0; margin-bottom: 20px; text-align: center;">
+                    Service Offering
+                </h3>
+                <div style="max-width: 450px; margin: 0 auto;">
+                    <div class="card" style="
+                        background: rgba(0, 242, 255, 0.1); 
+                        backdrop-filter: blur(10px); 
+                        border: 1px solid var(--accent); 
+                        box-shadow: 0 0 25px rgba(0, 242, 255, 0.4); 
+                        padding: 30px;
+                        ">
+                        <h3 style="color: var(--accent); margin-bottom: 10px; font-size: 1.3rem;">Paid Media Strategy</h3>
+                        <p style="font-size: 0.95rem; color: #aaa;">
+                            I plan and optimize high-performing Meta (Facebook/Instagram) advertising campaigns.
+                        </p>
+                        <div class="tags" style="margin-top: 15px; justify-content: flex-start;">
+                            <span>Meta Ads Manager</span>
+                            <span>Audience Segmentation</span>
+                            <span>CAPI Concepts</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="tags" style="justify-content: center; margin-bottom: 30px;">
+                <span>PHP</span><span>MySQL</span>
+                <span>Python</span><span>Flask</span>
+                <span>HTML5</span><span>CSS3</span>
+                <span>JavaScript</span><span>Git</span>
+            </div>
+
+            <a href="resume.pdf" download class="btn-primary" style="font-size: 14px; padding: 10px 25px;">
+                <i class="fas fa-download"></i> Download Resume
+            </a>
+        </div>
+    </section>
+
+    <section id="contact">
+        <footer>
+            <p>Copyright &copy; 2025 Albin P Sabu. Built with ❤️ and Code.</p>
+        </footer>
+    </section>
+
+    <div class="social-sidebar">
+        <a href="https://linkedin.com/in/albinpsabu" target="_blank" class="tab-linkedin"><i class="fab fa-linkedin-in"></i></a>
+        <a href="https://github.com/albinpsabu" target="_blank" class="tab-github"><i class="fab fa-github"></i></a>
+        <a href="mailto:albinpsabu5@gmail.com" class="tab-email"><i class="fas fa-envelope"></i></a>
+    </div>
+
+</body>
+</html>
